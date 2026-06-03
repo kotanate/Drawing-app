@@ -1,0 +1,27 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>icons/1.png</file>
+        <file>icons/clear.png</file>
+        <file>icons/ellipse.png</file>
+        <file>icons/eraser.png</file>
+        <file>icons/fill.png</file>
+        <file>icons/line.png</file>
+        <file>icons/open.png</file>
+        <file>icons/rectangle.png</file>
+        <file>icons/redo.png</file>
+        <file>icons/save.png</file>
+        <file>icons/undo.png</file>
+        <file>icons/width.png</file>
+        <file>icons/add_frame.png</file>
+        <file>icons/brush.png</file>
+        <file>icons/center.png</file>
+        <file>icons/del_frame.png</file>
+        <file>icons/dropper.png</file>
+        <file>icons/dup_frame.png</file>
+        <file>icons/hand.png</file>
+        <file>icons/new.png</file>
+        <file>icons/zoom.png</file>
+        <file>icons/onion.png</file>
+        <file>icons/book.png</file>
+    </qresource>
+</RCC>

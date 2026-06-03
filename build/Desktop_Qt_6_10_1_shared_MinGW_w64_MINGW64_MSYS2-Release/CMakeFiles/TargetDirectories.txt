@@ -1,0 +1,5 @@
+C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release/CMakeFiles/DrawingApp.dir
+C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release/CMakeFiles/edit_cache.dir
+C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release/CMakeFiles/rebuild_cache.dir
+C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release/CMakeFiles/DrawingApp_autogen_timestamp_deps.dir
+C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release/CMakeFiles/DrawingApp_autogen.dir

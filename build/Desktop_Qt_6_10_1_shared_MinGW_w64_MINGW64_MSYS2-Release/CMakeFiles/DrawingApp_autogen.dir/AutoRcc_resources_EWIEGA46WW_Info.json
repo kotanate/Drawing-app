@@ -1,0 +1,38 @@
+{
+	"BUILD_DIR" : "C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release/DrawingApp_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/kotas/Documents/test3",
+	"CMAKE_SOURCE_DIR" : "C:/Users/kotas/Documents/test3",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "MinGW Makefiles",
+	"INCLUDE_DIR" : "C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release/DrawingApp_autogen/include",
+	"INPUTS" : 
+	[
+		"C:/Users/kotas/Documents/test3/icons/redo.png",
+		"C:/Users/kotas/Documents/test3/icons/eraser.png",
+		"C:/Users/kotas/Documents/test3/icons/clear.png",
+		"C:/Users/kotas/Documents/test3/icons/1.png",
+		"C:/Users/kotas/Documents/test3/icons/save.png",
+		"C:/Users/kotas/Documents/test3/icons/open.png",
+		"C:/Users/kotas/Documents/test3/icons/pencil.png",
+		"C:/Users/kotas/Documents/test3/icons/width.png",
+		"C:/Users/kotas/Documents/test3/icons/undo.png",
+		"C:/Users/kotas/Documents/test3/icons/color.png",
+		"C:/Users/kotas/Documents/test3/icons/ellipse.png",
+		"C:/Users/kotas/Documents/test3/icons/fill.png",
+		"C:/Users/kotas/Documents/test3/icons/line.png",
+		"C:/Users/kotas/Documents/test3/icons/rectangle.png"
+	],
+	"LOCK_FILE" : "C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release/CMakeFiles/DrawingApp_autogen.dir/AutoRcc_resources_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "resources" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_resources.cpp",
+	"RCC_EXECUTABLE" : "C:/msys64/mingw64/share/qt6/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "C:/Users/kotas/Documents/test3/build/Desktop_Qt_6_10_1_shared_MinGW_w64_MINGW64_MSYS2-Release/CMakeFiles/DrawingApp_autogen.dir/AutoRcc_resources_EWIEGA46WW_Used.txt",
+	"SOURCE" : "C:/Users/kotas/Documents/test3/resources.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

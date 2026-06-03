@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+685d6ae11a563fba11b5bd762b3e7162 CMakeFiles/DrawingApp_autogen
+8b42ef3a85f57d1031f48e566f0f0e56 DrawingApp_autogen/EWIEGA46WW/qrc_resources.cpp
+ab00346e79ef89ed99bf3df28e011bab DrawingApp_autogen/timestamp
+4c6a4550c6561d3b997acdb3998700ca test3_autogen/timestamp
